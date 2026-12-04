@@ -141,17 +141,17 @@ export function SiteHeader({
   return (
     <header className="sticky top-0 z-40 w-full bg-white border-b border-[#dce4ec] shadow-xs">
       {/* Top Institutional Utility Bar */}
-      <div className="bg-[#102C46] text-white text-xs">
+      <div className="bg-[#E5F3FB] text-[#102C46] text-xs border-b border-[#CFE2F0]">
         <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-2 px-4 py-2 sm:px-6 lg:px-8">
           <div className="flex items-center gap-3">
-            <span className="font-medium tracking-wide text-[#EAF4FA]">
+            <span className="font-semibold tracking-wide text-[#102C46]">
               National University of Study and Research in Law (NUSRL), Ranchi
             </span>
             <a
               href={websiteUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden sm:inline-flex items-center gap-1 text-[#EAF4FA]/80 hover:text-white transition-colors"
+              className="hidden sm:inline-flex items-center gap-1 text-[#0D72B9] hover:text-[#102C46] transition-colors"
             >
               University Portal <ExternalLink className="h-3 w-3" />
             </a>
@@ -159,20 +159,20 @@ export function SiteHeader({
           <div className="flex items-center gap-4">
             <a
               href={`mailto:${officialEmail}`}
-              className="hidden md:inline-flex items-center gap-1.5 text-[#EAF4FA]/90 hover:text-white transition-colors"
+              className="hidden md:inline-flex items-center gap-1.5 text-[#263442] hover:text-[#0D72B9] transition-colors"
             >
-              <Mail className="h-3.5 w-3.5 text-[#147DB5]" />
+              <Mail className="h-3.5 w-3.5 text-[#0D72B9]" />
               {officialEmail}
             </a>
             <Link
               href="/blog/submit"
-              className="text-[#EAF4FA] hover:text-white font-medium transition-colors"
+              className="text-[#0D72B9] hover:text-[#102C46] font-semibold transition-colors"
             >
               Submit Article
             </Link>
             <Link
               href="/admin"
-              className="inline-flex items-center gap-1 rounded bg-[#147DB5]/25 px-2 py-0.5 text-[#EAF4FA] hover:bg-[#147DB5] hover:text-white transition-colors"
+              className="inline-flex items-center gap-1 rounded bg-[#0D72B9] px-2.5 py-0.5 text-white hover:bg-[#095992] transition-colors"
             >
               <ShieldCheck className="h-3 w-3" />
               Admin

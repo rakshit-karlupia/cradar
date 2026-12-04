@@ -31,20 +31,20 @@ export function NewsletterViewer({
       {/* Spotlight / Online PDF Reader */}
       <section className="rounded-xl border border-[#dce4ec] bg-white overflow-hidden shadow-xs">
         <div className="grid grid-cols-1 lg:grid-cols-12">
-          <div className="lg:col-span-4 bg-[#102C46] p-6 sm:p-8 text-white flex flex-col justify-between">
+          <div className="lg:col-span-4 bg-[#E5F3FB] p-6 sm:p-8 text-[#102C46] flex flex-col justify-between border-r border-[#CFE2F0]">
             <div>
-              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#147DB5]">
+              <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-widest text-[#0D72B9]">
                 <FileText className="h-4 w-4" />
                 {selected.is_latest ? 'Latest Edition' : 'Archived Issue'}
               </div>
-              <h2 className="mt-3 font-serif text-2xl font-bold text-white leading-snug">
+              <h2 className="mt-3 font-serif text-2xl font-bold text-[#102C46] leading-snug">
                 {selected.title}
               </h2>
-              <p className="mt-2 text-xs font-medium text-[#EAF4FA]/80">
+              <p className="mt-2 text-xs font-medium text-[#5c7085]">
                 {selected.volume_issue} · {selected.publication_date_label}
               </p>
 
-              <div className="my-5 relative h-52 w-40 overflow-hidden rounded border border-white/20 shadow-md">
+              <div className="my-5 relative h-52 w-40 overflow-hidden rounded border border-[#CFE2F0] shadow-md">
                 <Image
                   src={selected.cover_image_url || '/images/placeholders/newsletter-cover.svg'}
                   alt={selected.title}
@@ -53,16 +53,16 @@ export function NewsletterViewer({
                 />
               </div>
 
-              <p className="text-sm leading-relaxed text-[#EAF4FA]/85">
+              <p className="text-sm leading-relaxed text-[#263442]">
                 {selected.summary}
               </p>
             </div>
 
-            <div className="mt-6 flex flex-wrap gap-3 pt-4 border-t border-white/15">
+            <div className="mt-6 flex flex-wrap gap-3 pt-4 border-t border-[#CFE2F0]">
               <a
                 href={selected.pdf_url}
                 download
-                className="inline-flex items-center gap-2 rounded-md bg-[#147DB5] px-4 py-2.5 text-xs font-semibold text-white hover:bg-[#0e6594] transition-colors"
+                className="inline-flex items-center gap-2 rounded-md bg-[#0D72B9] px-4 py-2.5 text-xs font-semibold text-white hover:bg-[#095992] transition-colors"
               >
                 <Download className="h-4 w-4" />
                 Download PDF
@@ -71,7 +71,7 @@ export function NewsletterViewer({
                 href={selected.pdf_url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 rounded-md border border-white/30 px-4 py-2.5 text-xs font-semibold text-white hover:bg-white/10 transition-colors"
+                className="inline-flex items-center gap-2 rounded-md border border-[#0D72B9]/40 bg-white px-4 py-2.5 text-xs font-semibold text-[#102C46] hover:bg-[#F2F8FC] transition-colors"
               >
                 Open Fullscreen <ExternalLink className="h-3.5 w-3.5" />
               </a>

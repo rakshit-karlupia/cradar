@@ -62,20 +62,20 @@ export function AdminShell({
   return (
     <div className="min-h-screen flex bg-[#F5F7FA]">
       {/* Desktop Sidebar */}
-      <aside className="hidden lg:flex lg:w-68 lg:flex-col bg-[#102C46] text-white shrink-0">
-        <div className="flex items-center gap-3 px-5 py-5 border-b border-white/10">
+      <aside className="hidden lg:flex lg:w-68 lg:flex-col bg-[#E5F3FB] text-[#102C46] border-r border-[#CFE2F0] shrink-0">
+        <div className="flex items-center gap-3 px-5 py-5 border-b border-[#CFE2F0]">
           <Image
-            src="/images/cradr-logo.svg"
+            src="/images/cradr-logo.jpg"
             alt="CRADR Logo"
-            width={38}
-            height={38}
-            className="h-9 w-9 rounded bg-white/10 p-0.5"
+            width={44}
+            height={34}
+            className="h-9 w-11 rounded object-cover border border-[#CFE2F0]"
           />
           <div>
-            <p className="font-serif text-base font-bold text-white leading-tight">
+            <p className="font-serif text-base font-bold text-[#102C46] leading-tight">
               CRADR Admin
             </p>
-            <p className="text-[11px] text-[#EAF4FA]/70">NUSRL, Ranchi CMS</p>
+            <p className="text-[11px] text-[#5c7085]">NUSRL, Ranchi CMS</p>
           </div>
         </div>
 
@@ -93,8 +93,8 @@ export function AdminShell({
                 className={cn(
                   'flex items-center gap-3 rounded-md px-3 py-2.5 text-sm font-medium transition-colors',
                   active
-                    ? 'bg-[#147DB5] text-white'
-                    : 'text-[#EAF4FA]/80 hover:bg-white/10 hover:text-white'
+                    ? 'bg-[#0D72B9] text-white'
+                    : 'text-[#102C46]/85 hover:bg-white/70 hover:text-[#0D72B9]'
                 )}
               >
                 <Icon className="h-4 w-4 shrink-0" />
@@ -104,15 +104,15 @@ export function AdminShell({
           })}
         </nav>
 
-        <div className="border-t border-white/10 p-4 space-y-3 text-xs">
-          <div className="rounded-md bg-white/5 p-3">
-            <p className="font-semibold text-white truncate">{admin.full_name}</p>
-            <p className="text-[#EAF4FA]/70 truncate">{admin.email}</p>
+        <div className="border-t border-[#CFE2F0] p-4 space-y-3 text-xs">
+          <div className="rounded-md bg-white/80 border border-[#CFE2F0] p-3">
+            <p className="font-semibold text-[#102C46] truncate">{admin.full_name}</p>
+            <p className="text-[#5c7085] truncate">{admin.email}</p>
             <div className="mt-2 flex items-center justify-between">
-              <span className="rounded bg-[#147DB5]/30 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#EAF4FA]">
+              <span className="rounded bg-[#0D72B9]/15 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider text-[#0D72B9]">
                 {admin.role.replace('_', ' ')}
               </span>
-              <span className="text-[10px] text-[#EAF4FA]/60 uppercase">
+              <span className="text-[10px] text-[#5c7085] uppercase">
                 {authMode === 'supabase' ? 'Supabase' : 'Local Mode'}
               </span>
             </div>
@@ -121,7 +121,7 @@ export function AdminShell({
           <div className="flex items-center gap-2">
             <Link
               href="/"
-              className="flex-1 inline-flex items-center justify-center gap-1.5 rounded border border-white/20 px-3 py-2 text-xs font-medium text-white hover:bg-white/10"
+              className="flex-1 inline-flex items-center justify-center gap-1.5 rounded border border-[#CFE2F0] bg-white px-3 py-2 text-xs font-medium text-[#102C46] hover:border-[#0D72B9]"
             >
               View Site <ExternalLink className="h-3 w-3" />
             </Link>
@@ -129,7 +129,7 @@ export function AdminShell({
               type="button"
               onClick={handleLogout}
               disabled={loggingOut}
-              className="inline-flex items-center justify-center gap-1.5 rounded bg-white/10 px-3 py-2 text-xs font-medium text-white hover:bg-red-600/80 transition-colors cursor-pointer"
+              className="inline-flex items-center justify-center gap-1.5 rounded bg-[#0D72B9] px-3 py-2 text-xs font-medium text-white hover:bg-red-600 transition-colors cursor-pointer"
             >
               <LogOut className="h-3.5 w-3.5" />
               Exit

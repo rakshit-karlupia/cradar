@@ -380,21 +380,21 @@ async function HomeContent() {
               ))}
 
               {latestNewsletter && (
-                <div className="rounded-lg border border-[#147DB5]/30 bg-[#102C46] p-5 text-white">
-                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#147DB5]">
+                <div className="rounded-lg border border-[#CFE2F0] bg-[#E5F3FB] p-5 text-[#102C46]">
+                  <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-[#0D72B9]">
                     <FileText className="h-4 w-4" />
                     Latest Newsletter
                   </div>
-                  <h3 className="mt-2 font-serif text-lg font-bold text-white">
+                  <h3 className="mt-2 font-serif text-lg font-bold text-[#102C46]">
                     {latestNewsletter.title}
                   </h3>
-                  <p className="mt-1 text-xs text-[#EAF4FA]/75">
+                  <p className="mt-1 text-xs text-[#5c7085]">
                     {latestNewsletter.volume_issue} · {latestNewsletter.publication_date_label}
                   </p>
                   <div className="mt-4">
                     <Link
                       href="/newsletter"
-                      className="inline-flex items-center gap-1.5 rounded bg-[#147DB5] px-4 py-2 text-xs font-semibold text-white hover:bg-[#0e6594] transition-colors"
+                      className="inline-flex items-center gap-1.5 rounded bg-[#0D72B9] px-4 py-2 text-xs font-semibold text-white hover:bg-[#095992] transition-colors"
                     >
                       Read Newsletter PDF <ArrowRight className="h-3.5 w-3.5" />
                     </Link>
@@ -482,19 +482,19 @@ async function HomeContent() {
       <section className="bg-[#EAF4FA] py-16 border-t border-[#dce4ec]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 items-start">
-            <div className="lg:col-span-7 rounded-xl bg-[#102C46] p-8 sm:p-10 text-white shadow-sm">
-              <p className="text-xs font-semibold uppercase tracking-widest text-[#147DB5]">
+            <div className="lg:col-span-7 rounded-xl border border-[#CFE2F0] bg-[#F2F8FC] p-8 sm:p-10 text-[#102C46] shadow-xs">
+              <p className="text-xs font-semibold uppercase tracking-widest text-[#0D72B9]">
                 Stay Informed
               </p>
-              <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-white">
+              <h2 className="mt-2 font-serif text-2xl sm:text-3xl font-bold text-[#102C46]">
                 Subscribe to the CRADR Newsletter
               </h2>
-              <p className="mt-3 text-sm sm:text-base text-[#EAF4FA]/85 leading-relaxed">
+              <p className="mt-3 text-sm sm:text-base text-[#263442] leading-relaxed">
                 Receive quarterly ADR updates, case digests, calls for submissions, and
                 competition announcements from CRADR, NUSRL Ranchi.
               </p>
               <div className="mt-6">
-                <NewsletterSubscribeForm variant="dark" />
+                <NewsletterSubscribeForm variant="light" />
               </div>
             </div>
 
