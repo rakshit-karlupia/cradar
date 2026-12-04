@@ -57,101 +57,92 @@ async function HomeContent() {
 
   return (
     <>
-      {/* B. Academic Editorial Hero Section */}
-      <section className="relative overflow-hidden bg-[#102C46] text-white border-b border-[#147DB5]/30">
+      {/* B. Academic Editorial Hero Section (Light Blue Theme) */}
+      <section className="relative overflow-hidden bg-gradient-to-br from-[#E5F3FB] via-[#F2F8FC] to-[#D6ECFA] text-[#102C46] border-b border-[#cfe2f0]">
         <div
           aria-hidden="true"
-          className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(20,125,181,0.22),transparent_55%)]"
+          className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(13,114,185,0.14),transparent_55%)]"
         />
         <div className="relative mx-auto max-w-7xl px-4 py-16 sm:px-6 sm:py-22 lg:px-8">
           <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-12">
             <div className="lg:col-span-7 space-y-6">
-              <div className="inline-flex items-center gap-2 rounded-full border border-[#147DB5]/50 bg-[#147DB5]/15 px-3.5 py-1 text-xs font-semibold uppercase tracking-widest text-[#EAF4FA]">
-                <Scale className="h-3.5 w-3.5 text-[#147DB5]" />
+              <div className="inline-flex items-center gap-2 rounded-full border border-[#0D72B9]/30 bg-white/80 px-3.5 py-1 text-xs font-semibold uppercase tracking-widest text-[#0D72B9] shadow-xs">
+                <Scale className="h-3.5 w-3.5 text-[#0D72B9]" />
                 {settings.institution_name}
               </div>
 
-              <h1 className="font-serif text-3xl sm:text-4xl lg:text-[2.85rem] font-bold leading-[1.18] tracking-tight text-white">
+              <h1 className="font-serif text-3xl sm:text-4xl lg:text-[2.85rem] font-bold leading-[1.18] tracking-tight text-[#102C46]">
                 {settings.hero_headline}
               </h1>
 
-              <p className="max-w-2xl text-base sm:text-lg leading-relaxed text-[#EAF4FA]/85">
+              <p className="max-w-2xl text-base sm:text-lg leading-relaxed text-[#263442]">
                 {settings.hero_description}
               </p>
 
               <div className="flex flex-wrap items-center gap-4 pt-2">
                 <Link
                   href="/blog"
-                  className="inline-flex items-center gap-2 rounded-md bg-[#147DB5] px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-[#0e6594] transition-colors"
+                  className="inline-flex items-center gap-2 rounded-md bg-[#0D72B9] px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-[#095992] transition-colors"
                 >
                   Explore Our Research
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 <Link
                   href="/events"
-                  className="inline-flex items-center gap-2 rounded-md border border-white/30 bg-white/5 px-6 py-3 text-sm font-semibold text-white hover:bg-white/15 transition-colors"
+                  className="inline-flex items-center gap-2 rounded-md border border-[#0D72B9]/40 bg-white px-6 py-3 text-sm font-semibold text-[#102C46] hover:bg-[#E5F3FB] transition-colors"
                 >
                   Upcoming Events
-                  <Calendar className="h-4 w-4" />
+                  <Calendar className="h-4 w-4 text-[#0D72B9]" />
                 </Link>
               </div>
             </div>
 
-            {/* Institutional Editorial Visual Card */}
+            {/* Institutional Editorial Visual Card with Official CRADR Logo */}
             <div className="lg:col-span-5">
-              <div className="rounded-xl border border-white/15 bg-white/5 p-6 sm:p-8 backdrop-blur-xs">
-                <div className="flex items-center gap-4 border-b border-white/15 pb-5">
-                  <div className="h-16 w-16 rounded-lg bg-[#102C46] border border-[#147DB5]/50 p-1.5 shrink-0">
-                    <Image
-                      src="/images/cradr-logo.svg"
-                      alt="CRADR NUSRL Official Emblem"
-                      width={64}
-                      height={64}
-                      className="h-full w-full object-contain"
-                    />
-                  </div>
-                  <div>
-                    <p className="text-xs font-semibold uppercase tracking-widest text-[#147DB5]">
-                      Research Verticals
-                    </p>
-                    <h2 className="font-serif text-xl font-bold text-white mt-0.5">
-                      Centre for Research in ADR
-                    </h2>
-                  </div>
+              <div className="rounded-xl border border-[#cfe2f0] bg-white/95 p-6 sm:p-8 shadow-sm">
+                <div className="overflow-hidden rounded-lg border border-[#cfe2f0] bg-[#0D72B9]">
+                  <Image
+                    src="/images/cradr-logo.jpg"
+                    alt="CRADR – Centre for Research in Alternative Dispute Resolution Official Logo"
+                    width={640}
+                    height={480}
+                    className="w-full h-auto object-cover"
+                    priority
+                  />
                 </div>
 
-                <dl className="mt-5 grid grid-cols-2 gap-4 text-sm">
-                  <div className="rounded-lg border border-white/10 bg-white/5 p-3.5">
-                    <dt className="text-xs text-[#EAF4FA]/70">Arbitration</dt>
-                    <dd className="mt-1 font-medium text-white">
+                <dl className="mt-5 grid grid-cols-2 gap-3 text-sm">
+                  <div className="rounded-lg border border-[#cfe2f0] bg-[#F2F8FC] p-3">
+                    <dt className="text-xs text-[#5c7085]">Arbitration</dt>
+                    <dd className="mt-0.5 font-semibold text-[#102C46]">
                       Domestic &amp; Cross-Border
                     </dd>
                   </div>
-                  <div className="rounded-lg border border-white/10 bg-white/5 p-3.5">
-                    <dt className="text-xs text-[#EAF4FA]/70">Mediation</dt>
-                    <dd className="mt-1 font-medium text-white">
+                  <div className="rounded-lg border border-[#cfe2f0] bg-[#F2F8FC] p-3">
+                    <dt className="text-xs text-[#5c7085]">Mediation</dt>
+                    <dd className="mt-0.5 font-semibold text-[#102C46]">
                       Statutory &amp; Clinical ADR
                     </dd>
                   </div>
-                  <div className="rounded-lg border border-white/10 bg-white/5 p-3.5">
-                    <dt className="text-xs text-[#EAF4FA]/70">Negotiation</dt>
-                    <dd className="mt-1 font-medium text-white">
+                  <div className="rounded-lg border border-[#cfe2f0] bg-[#F2F8FC] p-3">
+                    <dt className="text-xs text-[#5c7085]">Negotiation</dt>
+                    <dd className="mt-0.5 font-semibold text-[#102C46]">
                       Interest-Based Practice
                     </dd>
                   </div>
-                  <div className="rounded-lg border border-white/10 bg-white/5 p-3.5">
-                    <dt className="text-xs text-[#EAF4FA]/70">Publications</dt>
-                    <dd className="mt-1 font-medium text-white">
+                  <div className="rounded-lg border border-[#cfe2f0] bg-[#F2F8FC] p-3">
+                    <dt className="text-xs text-[#5c7085]">Publications</dt>
+                    <dd className="mt-0.5 font-semibold text-[#102C46]">
                       Blog, Digests &amp; Bulletins
                     </dd>
                   </div>
                 </dl>
 
-                <div className="mt-5 flex items-center justify-between border-t border-white/15 pt-4 text-xs text-[#EAF4FA]/80">
+                <div className="mt-5 flex items-center justify-between border-t border-[#cfe2f0] pt-4 text-xs text-[#5c7085]">
                   <span>Open for rolling manuscript submissions</span>
                   <Link
                     href="/blog/submit"
-                    className="font-semibold text-[#EAF4FA] hover:text-white underline underline-offset-4"
+                    className="font-semibold text-[#0D72B9] hover:text-[#102C46] underline underline-offset-4"
                   >
                     Submit Article →
                   </Link>

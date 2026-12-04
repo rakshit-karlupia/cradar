@@ -13,13 +13,13 @@ export function SiteFooter({ settings }: { settings: SiteSettings }) {
           {/* Column 1: CRADR Branding */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <div className="h-12 w-12 rounded-lg bg-white/10 p-1 border border-white/15 shrink-0">
+              <div className="h-12 w-16 rounded-md bg-[#0D72B9] overflow-hidden border border-white/15 shrink-0">
                 <Image
-                  src="/images/cradr-logo.svg"
+                  src="/images/cradr-logo.jpg"
                   alt="NUSRL CRADR Logo"
-                  width={48}
+                  width={64}
                   height={48}
-                  className="h-full w-full object-contain"
+                  className="h-full w-full object-cover"
                 />
               </div>
               <div>

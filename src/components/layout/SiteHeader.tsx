@@ -186,13 +186,13 @@ export function SiteHeader({
         <div className="flex h-20 items-center justify-between gap-4">
           {/* Logo & Institutional Identity */}
           <Link href="/" className="flex items-center gap-3 group shrink-0">
-            <div className="relative h-12 w-12 overflow-hidden rounded-lg border border-[#dce4ec] bg-[#102C46] p-0.5 shadow-xs">
+            <div className="relative h-12 w-16 overflow-hidden rounded-md border border-[#cfe2f0] bg-[#0D72B9] shadow-xs">
               <Image
-                src="/images/cradr-logo.svg"
+                src="/images/cradr-logo.jpg"
                 alt="NUSRL CRADR Emblem"
-                width={48}
+                width={64}
                 height={48}
-                className="h-full w-full object-contain"
+                className="h-full w-full object-cover"
                 priority
               />
             </div>

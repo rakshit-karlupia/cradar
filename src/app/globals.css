@@ -1,15 +1,15 @@
 @import "tailwindcss";
 
 :root {
-  --cradr-blue: #147db5;
-  --cradr-blue-dark: #0e6594;
+  --cradr-blue: #0d72b9;
+  --cradr-blue-dark: #095992;
   --cradr-navy: #102c46;
   --cradr-white: #ffffff;
-  --cradr-bg: #f5f7fa;
-  --cradr-blue-light: #eaf4fa;
-  --cradr-text: #263442;
-  --cradr-muted: #718096;
-  --cradr-border: #dce4ec;
+  --cradr-bg: #f2f8fc;
+  --cradr-blue-light: #e5f3fb;
+  --cradr-text: #1e3246;
+  --cradr-muted: #5c7085;
+  --cradr-border: #cfe2f0;
 }
 
 @theme inline {
