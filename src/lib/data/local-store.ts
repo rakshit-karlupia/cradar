@@ -3,7 +3,9 @@ import path from 'node:path';
 import type { CradrDatabase } from '@/types/database';
 import { INITIAL_SEED_DATA } from './seed-data';
 
-const DATA_DIR = path.join(process.cwd(), '.data');
+const DATA_DIR = process.env.VERCEL
+  ? path.join('/tmp', 'cradr-data')
+  : path.join(process.cwd(), '.data');
 const DB_PATH = path.join(DATA_DIR, 'cradr-db.json');
 
 let writeLock: Promise<void> = Promise.resolve();
