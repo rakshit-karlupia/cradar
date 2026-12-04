@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#102C46"/>
+  <rect x="44" y="44" width="872" height="452" stroke="#147DB5" stroke-width="1.5" stroke-opacity="0.45"/>
+  <path d="M640 370L750 180L860 370H640Z" fill="#147DB5" fill-opacity="0.16" stroke="#147DB5" stroke-width="2"/>
+  <text x="110" y="195" fill="#147DB5" font-family="sans-serif" font-size="16" font-weight="600" letter-spacing="3">THE CRADR BLOG · NEGOTIATION</text>
+  <text x="110" y="262" fill="#FFFFFF" font-family="Georgia, serif" font-size="38" font-weight="700">Principled Negotiation &amp;</text>
+  <text x="110" y="312" fill="#FFFFFF" font-family="Georgia, serif" font-size="38" font-weight="700">Dispute Prevention</text>
+  <text x="110" y="368" fill="#EAF4FA" fill-opacity="0.78" font-family="sans-serif" font-size="18">NUSRL Ranchi · Centre for Research in ADR</text>
+</svg>

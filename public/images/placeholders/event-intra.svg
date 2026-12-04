@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#14324E"/>
+  <rect x="40" y="40" width="880" height="460" stroke="#EAF4FA" stroke-opacity="0.3" stroke-width="1.5"/>
+  <rect x="660" y="150" width="200" height="240" rx="10" fill="#147DB5" fill-opacity="0.2" stroke="#147DB5" stroke-width="2"/>
+  <text x="100" y="180" fill="#EAF4FA" font-family="sans-serif" font-size="16" font-weight="600" letter-spacing="3">CAMPUS CAPACITY BUILDING</text>
+  <text x="100" y="250" fill="#FFFFFF" font-family="Georgia, serif" font-size="40" font-weight="700">Intra Mediation</text>
+  <text x="100" y="302" fill="#FFFFFF" font-family="Georgia, serif" font-size="40" font-weight="700">Competition</text>
+  <text x="100" y="365" fill="#EAF4FA" fill-opacity="0.8" font-family="sans-serif" font-size="18">National University of Study and Research in Law, Ranchi</text>
+</svg>

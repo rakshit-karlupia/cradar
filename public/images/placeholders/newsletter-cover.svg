@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 840" fill="none">
+  <rect width="640" height="840" fill="#102C46"/>
+  <rect x="36" y="36" width="568" height="768" stroke="#147DB5" stroke-width="2"/>
+  <rect x="72" y="96" width="96" height="6" fill="#147DB5"/>
+  <text x="72" y="155" fill="#EAF4FA" font-family="sans-serif" font-size="18" letter-spacing="3">NUSRL RANCHI · CRADR</text>
+  <text x="72" y="250" fill="#FFFFFF" font-family="Georgia, serif" font-size="50" font-weight="700">ADR Quarterly</text>
+  <text x="72" y="312" fill="#FFFFFF" font-family="Georgia, serif" font-size="50" font-weight="700">Newsletter</text>
+  <text x="72" y="380" fill="#EAF4FA" fill-opacity="0.8" font-family="sans-serif" font-size="20">Jurisprudence · Statutory Updates · Centre Activities</text>
+  <circle cx="480" cy="630" r="110" fill="#147DB5" fill-opacity="0.18" stroke="#147DB5" stroke-width="1.5"/>
+  <text x="72" y="750" fill="#EAF4FA" fill-opacity="0.7" font-family="sans-serif" font-size="15">Placeholder Cover — Upload PDF &amp; Cover via Admin</text>
+</svg>

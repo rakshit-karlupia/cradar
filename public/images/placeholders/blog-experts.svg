@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#133452"/>
+  <rect x="44" y="44" width="872" height="452" stroke="#EAF4FA" stroke-width="1" stroke-opacity="0.25"/>
+  <circle cx="760" cy="270" r="130" stroke="#147DB5" stroke-width="2" fill="#147DB5" fill-opacity="0.14"/>
+  <text x="110" y="195" fill="#EAF4FA" font-family="sans-serif" font-size="16" font-weight="600" letter-spacing="3">ADR EXPERTS’ CORNER</text>
+  <text x="110" y="262" fill="#FFFFFF" font-family="Georgia, serif" font-size="38" font-weight="700">Practitioner Perspectives &amp;</text>
+  <text x="110" y="312" fill="#FFFFFF" font-family="Georgia, serif" font-size="38" font-weight="700">Doctrinal Insights</text>
+  <text x="110" y="368" fill="#EAF4FA" fill-opacity="0.78" font-family="sans-serif" font-size="18">Invited Essays &amp; Commentary · NUSRL CRADR</text>
+</svg>
